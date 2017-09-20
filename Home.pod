@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>vape Website</title>
+    <link rel="stylesheet" type="text/css" href="/macdendanh/kkaa.css" />
+</head>
+<body>
+	<p> <a href="#cuoi" id="dau"> Về Cuối Trang </a> </p>
+    <div id="wrapper">
+        <div id="banner">
+			<h2><marquee>Chào Mừng Bạn Đến Với Vape Thuốc Lá Điện Tử Mạc Đen Danh </marquee></h2>
+			<form class="timkiem">
+				Tìm Kiếm Sản Phẩm:<br>
+				<input type="text" name="firstname" >
+				<input type="submit" value="Tìm Kiếm"></br>
+			</form> 
+		    
+			<img src="kk/logo.png" class="hinhanh">
+			<h4> Vape Mạc Đen Danh <br> Khẳng Định Đẳng Cấp </h4>
+			
+			<div id="tren">
+				<ul id="nav">
+					<li><a href="#" > Trang Chủ </a></li>
+					<li><a href="#" > Sản phẩm </a></li>
+					<li><a href="#" > Tin Tức </a></li>
+					<li><a href="#"> Báo Giá </a></li>
+					<li><a href="#"> Hỗ Trợ </a></li>
+				</ul>
+			</div>
+		</div>
+		<div id="phai">
+			<h5><marquee> Địa Chỉ Liên Hệ </marquee></h5> 
+			<p><center> 64/5 Trần Cao Vân - Thanh Khuê - Đà Nẵng </center></p>
+			<img src="/macdendanh/kk/123.jpg" class="gmail">
+			<p> macdendanh@gmail.com </p>
+			<img src="/macdendanh/kk/dt.jpg" class="dienthoai">
+			<p> 086.888.04.03 </p>
+			<img src="/macdendanh/kk/fb.jpg" class="fb">
+			<p> Mạc Đen Danh </p>
+			<h3> Thời Mở  Cửa </h3>
+			<ul class="lichlv">
+				<li>Sáng:7h30-11h30</li>
+				<li>Chiều:13h30-17h</li>
+				<li>Từ thứ 2 đến thứ 7</li>
+			</ul>
+			<h3>Chăm sóc khách hàng</h3>
+			<p>Bộ phận Hỗ Trợ Trực Tuyến </p>
+			<img src="dt.jpg" class="dienthoai">
+			<p> 086.888.04.03 </p>
+			<p>Bộ phận Bảo Dưỡng </p>
+			<img src="dt.jpg" class="dienthoai">
+			<p> 086.888.04.03 </p>
+				
+		</div>
+		<div id="trai">
+			<h3> Vape Store </h3>
+				<ul>
+					<li><a href="#">Giường gỗ công nghiệp</a></li>
+					<li><a href="#">Giường gỗ tự nhiên</a></li>
+					<li><a href="#">Giường inox </a></li>
+					<li><a href="#">Giường ngủ hiện đại</a></li>
+				</ul>
+			<h3> Tinh Dầu Vape</h3>
+				<ul>
+					<li><a href="#">Tủ áo quần</a></li>
+					<li><a href="#">Bàn trang điểm</a></li>
+					<li><a href="#">Tủ đầu giường</a></li>
+					<li><a href="#">chăn ga gối nệm</a></li>
+					<li><a href="#">Giường tầng</a></li>
+				</ul>
+			<h3> Phụ Kiện Vape </h3>
+				<ul>
+					<li><a href="#">Tủ bếp gỗ tự nhiên</a></li>
+					<li><a href="#">Kệ bếp gỗ tự nhiên</a></li>
+					<li><a href="#">Tủ bếp gỗ công nghiệp</a></li>
+				</ul>
+			<h3> Tin Tức Vape </h3>
+				<ul>
+					<li><a href="#">Sofa bao da cao cấp</a></li>
+					<li><a href="#">Sofa phòng khách</a></li>
+					<li><a href="#">Sofa giả mây</a></li>
+					<li><a href="#">Sofa gỗ cao cấp</a></li>
+				</ul>	
+		</div>
+		<div id="giua">
+			<h5 class="sp"><marquee>Các Sản Phẩm Bán Chạy Nhất Trong Tuần</marquee></h5>
+			<div id="G1">
+				<img src="giuong-ngu-go-oc-cho4.jpg" class="giuongngu">
+				<center><h6> Smokjoy Club 50 Micro Kit <br>Mã:45548886<br>Giá Bán:5,100,000 đ</h6></center>
+			</div>
+			<div id="G2">	
+				<img src="mau-phong-khach-dien-tich-rong-13a.jpg" class="salong">
+				
+				<center><h6> Tesla Biturbo Mech Dual Kit Chính Hãng <br>Mã:24696357<br>Giá Bán:2,600,000 đ</h6></center>
+			</div>
+			<h5 class="sp1"><marquee>Các Sản Phẩm Mới Nhất</marquee></h5>
+			<div id="G3">
+				<img src="aoquan.jpg" class="aoquan">
+				<center><h6> Tesla Terminator 90W Full Kit With RDA Teslacigs <br>Mã:63461331<br>Giá Bán:1,950,000 đ</h6></center>
+			</div>
+			<div id="G4">
+				<img src="bàn-ăn-gỗ.jpg" class="banan"> 
+				<center><h6> Snow Wolf Mini Plus 80W Kit  <br>Mã:57534525<br>Giá Bán:3,470,000 đ</h6></center>
+			</div>
+			<div id="qqq">
+				<h5 class="qq"><marquee>Hân Hạnh Được Phục Vụ Quý Khách</marquee></h5>
+			</div>
+		</div>
+		<div id="duoi"> 
+			<div class="thongtin">
+				<h6>Thông Tin Công Ty 
+				<ul class="sd1">
+					<li><a href="#">Giới thiệu về công ty</a></li>
+					<li><a href="#">Tiêu chí bán hàng</a></li>
+					<li><a href="#">Đối tác chiến lược</a></li>
+				</ul > 	</h6>
+				<h6>Chính Sách 
+				<ul class="sd2">
+					<li><a href="#">Phương thức thanh toán</a></li>
+					<li><a href="#">Chính sách đổi trả</a></li>
+					<li><a href="#">Chính sách vận chuyển</a></li>
+					<li><a href="#">Chính sách bảo hành</a></li>
+				</ul> 	</h6>
+				<h6>Hỗ Trợ Khách Hàng 
+				<ul class="sd3">
+					<li><a href="#">Hướng dẫn mua hàng</a></li>
+					<li><a href="#">Hình thức thanh toán</a></li>
+					<li><a href="#">Hình thức đổi-trả</a></li>
+					<li><a href="#">Chăm sóc khách hàng</a></li>
+				</ul> 	</h6>
+				<h6>Có Thắc Mắc
+				<ul class="sd4">
+					<li><a href="#">Lên Hệ: 086.888.04.03 </a></li>
+					<a href="#dau" id="cuoi">Lên Đầu Trang </a> </p>
+					
+				</ul> 	</h6>
+			<div>
+		</div>
+	</div>	
+</body>
+</html>
+
